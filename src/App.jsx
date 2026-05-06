@@ -26,6 +26,9 @@ import CompanyManagement from "./pages/admin/CompanyManagement";
 import EmployerManagement from "./pages/admin/EmployerManagement";
 import ContactMessages from "./pages/admin/ContactMessages";
 
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
 function App() {
   return (
     <AuthProvider>
@@ -35,6 +38,18 @@ function App() {
             <ThemeProvider>
               <Router>
                 <ScrollToTop />
+                <ToastContainer 
+                  position="top-right"
+                  autoClose={5000}
+                  hideProgressBar={false}
+                  newestOnTop={false}
+                  closeOnClick
+                  rtl={false}
+                  pauseOnFocusLoss
+                  draggable
+                  pauseOnHover
+                  theme="colored"
+                />
                 <Routes>
                 <Route path="/" element={<Layout />}>
                   <Route index element={<Home />} />
