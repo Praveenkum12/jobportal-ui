@@ -27,10 +27,10 @@ const httpClient = axios.create({
  * These endpoints will not include the Authorization header
  */
 const PUBLIC_ENDPOINTS = [
-  "/auth/login",
-  "/auth/register",
-  "/companies",
-  "/contacts",
+  "/auth/login/public",
+  "/auth/register/public",
+  "/companies/public",
+  "/contacts/public",
 ];
 
 /**
